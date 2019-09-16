@@ -2,3 +2,4 @@ El término metadata (en inglés) hace referencia a “datos acerca de los datos
 
 Es TecFlix, el nombre del primer programa del curso CE 2103 Algoritmos y Estructuras de Datos II , de la carrera de Ingeniería en Computadores del Instituto Tecnológico de Costa Rica, una aplicación, donde se podrá visualizar la información y trailers de películas o series de televisión. La aplicación se provee de una metadata suministrada en formato csv,  esta muestra las películas listadas en el dataset junto con información sobre estas, de igual forma provisto por el link en el mismo archivo, se debe poder obtener el trailer y poster de la película que se haya seleccionado en instancia. 
 
+![logo](https://user-images.githubusercontent.com/18080793/64974820-ced96f00-d86a-11e9-80c9-838436fca891.gif)
