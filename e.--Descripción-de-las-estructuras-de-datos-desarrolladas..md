@@ -9,7 +9,7 @@
 **Matriz**
 
 
-![matrix](https://user-images.githubusercontent.com/18080793/64989700-4b7c4580-d88b-11e9-8fa5-362781358045.gif)
+![matrix](https://user-images.githubusercontent.com/18080793/64989774-81212e80-d88b-11e9-8a34-97ff6eed5193.gif)
 
 
 **Descripción:** Las matrices es un arreglo de dos arrays unidimensionales adyacentes, los cuales al estar unido forma un espacio dimensional para el almacenamiento de datos, los cuales guardan un datos no solo en un espacio de la fila, sino en una columna asociada a la misma, esta puede crecer tantas veces sea necesario según la naturaleza de la función.
