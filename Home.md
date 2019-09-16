@@ -1,6 +1,6 @@
 **Equipo:**
 
-Joshua Guzmán Quesada - Desarrollador - @joshual777
+Joshua Guzmán Quesada - Desarrollador - [joshual777](https://github.com/joshual777)
 
 
 **Responsable Técnico:**
