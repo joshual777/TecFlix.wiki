@@ -8,6 +8,10 @@
 
 **Matriz**
 
+
+![matrix](https://user-images.githubusercontent.com/18080793/64989700-4b7c4580-d88b-11e9-8fa5-362781358045.gif)
+
+
 **Descripción:** Las matrices es un arreglo de dos arrays unidimensionales adyacentes, los cuales al estar unido forma un espacio dimensional para el almacenamiento de datos, los cuales guardan un datos no solo en un espacio de la fila, sino en una columna asociada a la misma, esta puede crecer tantas veces sea necesario según la naturaleza de la función.
 
 **Implementación**: La implementación de la matriz está en el almacenamiento de cada uno de los elementos previstos en el dataset suministrado, en este cada una de las filas de la matriz es una de las películas y por ende cada una de las filas de la misma es una características, estas se acceden mediante su índice para mostrarlos en la interfaz gráfica según al información que haya sido solicitada, es aquí donde se toma el link a la página que contiene la películas.
