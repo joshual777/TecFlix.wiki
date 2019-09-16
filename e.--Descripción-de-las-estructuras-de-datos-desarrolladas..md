@@ -4,4 +4,10 @@
 
 **Descripción:** Las listas enlazadas son líneas de diferentes datos, las cuales están compuestas por nodos, tienen el dato deseado y la dirección del nodo anterior a él, en el caso del último nodo el siguiente tiene un valor de "null". Para acceder a la lista se tiene que tener la dirección del último nodo que se agregó y se va ir recorriendo la lista llamando al siguiente nodo encontrar el dato deseado o hasta llegar al final de la lista.
 
-**Implementación:** Se implementan las listas enlazadas la matriz de interfaz, para almacenar datos de las posiciones y comparar después con la ficha colocada. La segunda es en el lemario, ya que está es una lista compuesta por la cantidad de palabras que conforman el archivo de esta. La tercera es en los turnos del juego y monitoreo de acciones.
+**Implementación:** Se implementan las listas enlazadas para almacenar, el link de la película que haya sido tomado del array, para manejar solamente este de forma individual, al igual que el link del video e imagen provistos por la función de parsing.
+
+**Matriz**
+
+**Descripción:** Las matrices es un arreglo de dos arrays unidimensionales adyacentes, los cuales al estar unido forma un espacio dimensional para el almacenamiento de datos, los cuales guardan un datos no solo en un espacio de la fila, sino en una columna asociada a la misma, esta puede crecer tantas veces sea necesario según la naturaleza de la función.
+
+**Implementación**: La implementación de la matriz está en el almacenamiento de cada uno de los elementos previstos en el dataset suministrado, en este cada una de las filas de la matriz es una de las películas y por ende cada una de las filas de la misma es una características, estas se acceden mediante su índice para mostrarlos en la interfaz gráfica según al información que haya sido solicitada, es aquí donde se toma el link a la página que contiene la películas.
